@@ -113,7 +113,7 @@ material
 				fragmentShader = custom/color_tex_fs
 				sampler u_sampler0
 				{
-					path = MeshRendererTest/monguger.tga
+					path = MeshRendererTest/monguger.png
 				}
 			}
 		}
