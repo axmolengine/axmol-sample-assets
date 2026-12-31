@@ -1091,7 +1091,7 @@
 			"textures": [
 				{
 					"id": "Map #1", 
-					"filename": "monguger.tga", 
+					"filename": "monguger.png", 
 					"type": "DIFFUSE", 
 					"wrapModeU": "REPEAT", 
 					"wrapModeV": "REPEAT"
